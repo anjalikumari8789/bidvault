@@ -1,7 +1,7 @@
 import app from './app.js';
 import cloudinary from 'cloudinary';
 
-const port = process.env.PORT;
+const port = Number(process.env.PORT) || 3000;
 
 cloudinary.v2.config({
     cloud_name : process.env.CLOUD_NAME,

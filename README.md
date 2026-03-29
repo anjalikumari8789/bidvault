@@ -41,6 +41,3 @@ BidVault is a modern, MERN-stack web application designed for creating, managing
 * Auction Statistics: Tracks total, live, and ended auctions, along with revenue data, presented in a clear, visual format.
 
 * Responsive UI: Built with Tailwind CSS, featuring indigo-gray tones, gradients, and animations for a professional, modern aesthetic.
-
-
-
